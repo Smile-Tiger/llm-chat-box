@@ -165,7 +165,3 @@ pnpm dev
 ## 🤝 贡献指南
 
 欢迎提交 Issue 和 Pull Request 来帮助改进项目。
-
-## 📄 许可证
-
-[MIT License](LICENSE)
